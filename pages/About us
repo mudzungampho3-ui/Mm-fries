@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Mpho Chips & Fries</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/pages/">Home</a></li>
+        <li><a href="about us.html" class="active">About Us</a></li>
+        <li><a href="our work.html">Our Work</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="getinvovled.html">Get Involved</a></li>
+        <li><a href="contact us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About Us</h1>
+    <p>
+      Mpho Chips & Fries was founded with a simple dream: to share our love of fries with the community while 
+      creating opportunities for growth and connection. Over the years, we have transformed that dream into 
+      a reality, becoming more than just a food business. We are a team dedicated to excellence, using only 
+      the freshest ingredients and preparing every meal with care. Our story is built on hard work, passion, 
+      and a deep respect for our customers, who have supported us since day one. But our journey doesn’t stop 
+      at food—we are committed to making a difference in Venda by investing in education, health, and skills 
+      development programs. Every plate we serve is part of this bigger mission. We are not only here to feed 
+      appetites but also to inspire change, empower young people, and strengthen the bonds of community.  
+    </p>
+    
+    <div class="cards">
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>To be the go-to destination for irresistible gourmet fries, raising the bar for quality and customer experience.</p>
+      </div>
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>To serve flavorful fries with fresh ingredients and provide excellent service while uplifting our local community.</p>
+      </div>
+      <div class="card">
+        <h3>Our History</h3>
+        <p>Born in a small Venda kitchen, our story is one of growth, hard work, and community trust that turned us into a household name.</p>
+      </div>
+      <div class="card">
+        <h3>Our Goal</h3>
+        <p>To exceed expectations by blending quality food with initiatives that make a real difference in people’s lives.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mpho Mudzunga Organisation. All rights reserved.</p>
+  </footer>
+</body>
+</html>
